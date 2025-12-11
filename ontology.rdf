@@ -1,0 +1,872 @@
+<?xml version="1.0"?>
+<rdf:RDF xmlns="http://www.semanticweb.org/sasha/ontologies/2025/10/lab2/"
+     xml:base="http://www.semanticweb.org/sasha/ontologies/2025/10/lab2/"
+     xmlns:owl="http://www.w3.org/2002/07/owl#"
+     xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+     xmlns:xml="http://www.w3.org/XML/1998/namespace"
+     xmlns:xsd="http://www.w3.org/2001/XMLSchema#"
+     xmlns:lab2="http://www.semanticweb.org/sasha/ontologies/2025/10/lab2#"
+     xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#">
+    <owl:Ontology rdf:about="http://www.semanticweb.org/sasha/ontologies/2025/10/lab2"/>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Object Properties
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+    
+
+
+    <!-- http://www.semanticweb.org/sasha/ontologies/2025/10/lab2#authenticatesUser -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/sasha/ontologies/2025/10/lab2#authenticatesUser">
+        <rdfs:subPropertyOf rdf:resource="http://www.semanticweb.org/sasha/ontologies/2025/10/lab2#securityControls"/>
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AsymmetricProperty"/>
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/sasha/ontologies/2025/10/lab2#SecurityModule"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/sasha/ontologies/2025/10/lab2#Actor"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/sasha/ontologies/2025/10/lab2#authorizesAccess -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/sasha/ontologies/2025/10/lab2#authorizesAccess">
+        <rdfs:subPropertyOf rdf:resource="http://www.semanticweb.org/sasha/ontologies/2025/10/lab2#securityControls"/>
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AsymmetricProperty"/>
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/sasha/ontologies/2025/10/lab2#SecurityModule"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/sasha/ontologies/2025/10/lab2#Actor"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/sasha/ontologies/2025/10/lab2#cachesData -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/sasha/ontologies/2025/10/lab2#cachesData">
+        <rdfs:subPropertyOf rdf:resource="http://www.semanticweb.org/sasha/ontologies/2025/10/lab2#storesData"/>
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AsymmetricProperty"/>
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/sasha/ontologies/2025/10/lab2#CacheStorage"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/sasha/ontologies/2025/10/lab2#DataEntity"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/sasha/ontologies/2025/10/lab2#connectsToStorage -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/sasha/ontologies/2025/10/lab2#connectsToStorage">
+        <rdfs:subPropertyOf rdf:resource="http://www.semanticweb.org/sasha/ontologies/2025/10/lab2#systemInteractions"/>
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AsymmetricProperty"/>
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/sasha/ontologies/2025/10/lab2#SoftwareModule"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/sasha/ontologies/2025/10/lab2#StorageSystem"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/sasha/ontologies/2025/10/lab2#dataHandling -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/sasha/ontologies/2025/10/lab2#dataHandling">
+        <rdfs:subPropertyOf rdf:resource="http://www.w3.org/2002/07/owl#topObjectProperty"/>
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AsymmetricProperty"/>
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/sasha/ontologies/2025/10/lab2#SystemComponent"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/sasha/ontologies/2025/10/lab2#DataEntity"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/sasha/ontologies/2025/10/lab2#executesOperation -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/sasha/ontologies/2025/10/lab2#executesOperation">
+        <rdfs:subPropertyOf rdf:resource="http://www.semanticweb.org/sasha/ontologies/2025/10/lab2#performAction"/>
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AsymmetricProperty"/>
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/sasha/ontologies/2025/10/lab2#SoftwareModule"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/sasha/ontologies/2025/10/lab2#Process"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/sasha/ontologies/2025/10/lab2#initiatesRequest -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/sasha/ontologies/2025/10/lab2#initiatesRequest">
+        <rdfs:subPropertyOf rdf:resource="http://www.semanticweb.org/sasha/ontologies/2025/10/lab2#performAction"/>
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AsymmetricProperty"/>
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/sasha/ontologies/2025/10/lab2#Actor"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/sasha/ontologies/2025/10/lab2#Interface"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/sasha/ontologies/2025/10/lab2#performAction -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/sasha/ontologies/2025/10/lab2#performAction">
+        <rdfs:subPropertyOf rdf:resource="http://www.w3.org/2002/07/owl#topObjectProperty"/>
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AsymmetricProperty"/>
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/sasha/ontologies/2025/10/lab2#Actor"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/sasha/ontologies/2025/10/lab2#SystemComponent"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/sasha/ontologies/2025/10/lab2#persistsData -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/sasha/ontologies/2025/10/lab2#persistsData">
+        <rdfs:subPropertyOf rdf:resource="http://www.semanticweb.org/sasha/ontologies/2025/10/lab2#storesData"/>
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AsymmetricProperty"/>
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/sasha/ontologies/2025/10/lab2#DocumentOrientedStorage"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/sasha/ontologies/2025/10/lab2#DataEntity"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/sasha/ontologies/2025/10/lab2#retrievesData -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/sasha/ontologies/2025/10/lab2#retrievesData">
+        <rdfs:subPropertyOf rdf:resource="http://www.semanticweb.org/sasha/ontologies/2025/10/lab2#dataHandling"/>
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/sasha/ontologies/2025/10/lab2#SoftwareModule"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/sasha/ontologies/2025/10/lab2#DataEntity"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/sasha/ontologies/2025/10/lab2#routesRequestTo -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/sasha/ontologies/2025/10/lab2#routesRequestTo">
+        <rdfs:subPropertyOf rdf:resource="http://www.semanticweb.org/sasha/ontologies/2025/10/lab2#systemInteractions"/>
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AsymmetricProperty"/>
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/sasha/ontologies/2025/10/lab2#Interface"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/sasha/ontologies/2025/10/lab2#Controller"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/sasha/ontologies/2025/10/lab2#securityControls -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/sasha/ontologies/2025/10/lab2#securityControls">
+        <rdfs:subPropertyOf rdf:resource="http://www.w3.org/2002/07/owl#topObjectProperty"/>
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AsymmetricProperty"/>
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/sasha/ontologies/2025/10/lab2#SecurityModule"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/sasha/ontologies/2025/10/lab2#Actor"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/sasha/ontologies/2025/10/lab2#storesData -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/sasha/ontologies/2025/10/lab2#storesData">
+        <rdfs:subPropertyOf rdf:resource="http://www.semanticweb.org/sasha/ontologies/2025/10/lab2#dataHandling"/>
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AsymmetricProperty"/>
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/sasha/ontologies/2025/10/lab2#StorageSystem"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/sasha/ontologies/2025/10/lab2#DataEntity"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/sasha/ontologies/2025/10/lab2#systemInteractions -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/sasha/ontologies/2025/10/lab2#systemInteractions">
+        <rdfs:subPropertyOf rdf:resource="http://www.w3.org/2002/07/owl#topObjectProperty"/>
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#IrreflexiveProperty"/>
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/sasha/ontologies/2025/10/lab2#SystemComponent"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/sasha/ontologies/2025/10/lab2#SystemComponent"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/sasha/ontologies/2025/10/lab2#usesModule -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/sasha/ontologies/2025/10/lab2#usesModule">
+        <rdfs:subPropertyOf rdf:resource="http://www.semanticweb.org/sasha/ontologies/2025/10/lab2#systemInteractions"/>
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AsymmetricProperty"/>
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/sasha/ontologies/2025/10/lab2#Controller"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/sasha/ontologies/2025/10/lab2#SoftwareModule"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/sasha/ontologies/2025/10/lab2#validatesData -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/sasha/ontologies/2025/10/lab2#validatesData">
+        <rdfs:subPropertyOf rdf:resource="http://www.semanticweb.org/sasha/ontologies/2025/10/lab2#dataHandling"/>
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#IrreflexiveProperty"/>
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/sasha/ontologies/2025/10/lab2#ProcessingModule"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/sasha/ontologies/2025/10/lab2#DataEntity"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Data properties
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+    
+
+
+    <!-- http://www.semanticweb.org/sasha/ontologies/2025/10/lab2#fileAttributes -->
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/sasha/ontologies/2025/10/lab2#fileAttributes">
+        <rdfs:subPropertyOf rdf:resource="http://www.w3.org/2002/07/owl#topDataProperty"/>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/sasha/ontologies/2025/10/lab2#generalAttributes -->
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/sasha/ontologies/2025/10/lab2#generalAttributes">
+        <rdfs:subPropertyOf rdf:resource="http://www.w3.org/2002/07/owl#topDataProperty"/>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/sasha/ontologies/2025/10/lab2#hasContentBody -->
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/sasha/ontologies/2025/10/lab2#hasContentBody">
+        <rdfs:subPropertyOf rdf:resource="http://www.semanticweb.org/sasha/ontologies/2025/10/lab2#fileAttributes"/>
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/sasha/ontologies/2025/10/lab2#DataEntity"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/sasha/ontologies/2025/10/lab2#hasDescription -->
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/sasha/ontologies/2025/10/lab2#hasDescription">
+        <rdfs:subPropertyOf rdf:resource="http://www.semanticweb.org/sasha/ontologies/2025/10/lab2#generalAttributes"/>
+        <rdfs:domain rdf:resource="http://www.w3.org/2002/07/owl#Thing"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/sasha/ontologies/2025/10/lab2#hasFormat -->
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/sasha/ontologies/2025/10/lab2#hasFormat">
+        <rdfs:subPropertyOf rdf:resource="http://www.semanticweb.org/sasha/ontologies/2025/10/lab2#fileAttributes"/>
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/sasha/ontologies/2025/10/lab2#DataEntity"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/sasha/ontologies/2025/10/lab2#hasHost -->
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/sasha/ontologies/2025/10/lab2#hasHost">
+        <rdfs:subPropertyOf rdf:resource="http://www.semanticweb.org/sasha/ontologies/2025/10/lab2#systemAttributes"/>
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/sasha/ontologies/2025/10/lab2#StorageSystem"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/sasha/ontologies/2025/10/lab2#hasID -->
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/sasha/ontologies/2025/10/lab2#hasID">
+        <rdfs:subPropertyOf rdf:resource="http://www.semanticweb.org/sasha/ontologies/2025/10/lab2#generalAttributes"/>
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+        <rdfs:domain rdf:resource="http://www.w3.org/2002/07/owl#Thing"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/sasha/ontologies/2025/10/lab2#hasName -->
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/sasha/ontologies/2025/10/lab2#hasName">
+        <rdfs:subPropertyOf rdf:resource="http://www.semanticweb.org/sasha/ontologies/2025/10/lab2#generalAttributes"/>
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+        <rdfs:domain rdf:resource="http://www.w3.org/2002/07/owl#Thing"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/sasha/ontologies/2025/10/lab2#hasPort -->
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/sasha/ontologies/2025/10/lab2#hasPort">
+        <rdfs:subPropertyOf rdf:resource="http://www.semanticweb.org/sasha/ontologies/2025/10/lab2#systemAttributes"/>
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/sasha/ontologies/2025/10/lab2#StorageSystem"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#integer"/>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/sasha/ontologies/2025/10/lab2#hasRole -->
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/sasha/ontologies/2025/10/lab2#hasRole">
+        <rdfs:subPropertyOf rdf:resource="http://www.semanticweb.org/sasha/ontologies/2025/10/lab2#securityAttributes"/>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/sasha/ontologies/2025/10/lab2#hasSize -->
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/sasha/ontologies/2025/10/lab2#hasSize">
+        <rdfs:subPropertyOf rdf:resource="http://www.semanticweb.org/sasha/ontologies/2025/10/lab2#fileAttributes"/>
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/sasha/ontologies/2025/10/lab2#UnstructuredData"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#long"/>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/sasha/ontologies/2025/10/lab2#hasStatusCode -->
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/sasha/ontologies/2025/10/lab2#hasStatusCode">
+        <rdfs:subPropertyOf rdf:resource="http://www.semanticweb.org/sasha/ontologies/2025/10/lab2#systemAttributes"/>
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/sasha/ontologies/2025/10/lab2#Process"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#integer"/>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/sasha/ontologies/2025/10/lab2#hasTimestamp -->
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/sasha/ontologies/2025/10/lab2#hasTimestamp">
+        <rdfs:subPropertyOf rdf:resource="http://www.semanticweb.org/sasha/ontologies/2025/10/lab2#metricAttributes"/>
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/sasha/ontologies/2025/10/lab2#DataEntity"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#dateTime"/>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/sasha/ontologies/2025/10/lab2#hasToken -->
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/sasha/ontologies/2025/10/lab2#hasToken">
+        <rdfs:subPropertyOf rdf:resource="http://www.semanticweb.org/sasha/ontologies/2025/10/lab2#securityAttributes"/>
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/sasha/ontologies/2025/10/lab2#Actor"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/sasha/ontologies/2025/10/lab2#hasUnit -->
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/sasha/ontologies/2025/10/lab2#hasUnit">
+        <rdfs:subPropertyOf rdf:resource="http://www.semanticweb.org/sasha/ontologies/2025/10/lab2#metricAttributes"/>
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/sasha/ontologies/2025/10/lab2#SensorMetrics"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/sasha/ontologies/2025/10/lab2#hasUsername -->
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/sasha/ontologies/2025/10/lab2#hasUsername">
+        <rdfs:subPropertyOf rdf:resource="http://www.semanticweb.org/sasha/ontologies/2025/10/lab2#securityAttributes"/>
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/sasha/ontologies/2025/10/lab2#HumanUser"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/sasha/ontologies/2025/10/lab2#hasValue -->
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/sasha/ontologies/2025/10/lab2#hasValue">
+        <rdfs:subPropertyOf rdf:resource="http://www.semanticweb.org/sasha/ontologies/2025/10/lab2#metricAttributes"/>
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/sasha/ontologies/2025/10/lab2#SensorMetrics"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#double"/>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/sasha/ontologies/2025/10/lab2#metricAttributes -->
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/sasha/ontologies/2025/10/lab2#metricAttributes">
+        <rdfs:subPropertyOf rdf:resource="http://www.w3.org/2002/07/owl#topDataProperty"/>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/sasha/ontologies/2025/10/lab2#securityAttributes -->
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/sasha/ontologies/2025/10/lab2#securityAttributes">
+        <rdfs:subPropertyOf rdf:resource="http://www.w3.org/2002/07/owl#topDataProperty"/>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/sasha/ontologies/2025/10/lab2#systemAttributes -->
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/sasha/ontologies/2025/10/lab2#systemAttributes">
+        <rdfs:subPropertyOf rdf:resource="http://www.w3.org/2002/07/owl#topDataProperty"/>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Classes
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+    
+
+
+    <!-- http://www.semanticweb.org/sasha/ontologies/2025/10/lab2#APIService -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/sasha/ontologies/2025/10/lab2#APIService">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/sasha/ontologies/2025/10/lab2#Interface"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/sasha/ontologies/2025/10/lab2#AccessControl -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/sasha/ontologies/2025/10/lab2#AccessControl">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/sasha/ontologies/2025/10/lab2#Process"/>
+        <owl:disjointWith rdf:resource="http://www.semanticweb.org/sasha/ontologies/2025/10/lab2#DataOperation"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/sasha/ontologies/2025/10/lab2#Actor -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/sasha/ontologies/2025/10/lab2#Actor"/>
+    
+
+
+    <!-- http://www.semanticweb.org/sasha/ontologies/2025/10/lab2#Aggregation -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/sasha/ontologies/2025/10/lab2#Aggregation">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/sasha/ontologies/2025/10/lab2#DataOperation"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/sasha/ontologies/2025/10/lab2#Authentication -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/sasha/ontologies/2025/10/lab2#Authentication">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/sasha/ontologies/2025/10/lab2#AccessControl"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/sasha/ontologies/2025/10/lab2#Authorization -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/sasha/ontologies/2025/10/lab2#Authorization">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/sasha/ontologies/2025/10/lab2#AccessControl"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/sasha/ontologies/2025/10/lab2#AutomatedSystem -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/sasha/ontologies/2025/10/lab2#AutomatedSystem">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/sasha/ontologies/2025/10/lab2#Actor"/>
+        <owl:disjointWith rdf:resource="http://www.semanticweb.org/sasha/ontologies/2025/10/lab2#HumanUser"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/sasha/ontologies/2025/10/lab2#CRUD_Operation -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/sasha/ontologies/2025/10/lab2#CRUD_Operation">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/sasha/ontologies/2025/10/lab2#DataOperation"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/sasha/ontologies/2025/10/lab2#CacheStorage -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/sasha/ontologies/2025/10/lab2#CacheStorage">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/sasha/ontologies/2025/10/lab2#StorageSystem"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/sasha/ontologies/2025/10/lab2#Caching -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/sasha/ontologies/2025/10/lab2#Caching">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/sasha/ontologies/2025/10/lab2#DataOperation"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/sasha/ontologies/2025/10/lab2#ConfigurationFile -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/sasha/ontologies/2025/10/lab2#ConfigurationFile">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/sasha/ontologies/2025/10/lab2#SemiStructuredData"/>
+        <owl:disjointWith rdf:resource="http://www.semanticweb.org/sasha/ontologies/2025/10/lab2#SystemLogs"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/sasha/ontologies/2025/10/lab2#Controller -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/sasha/ontologies/2025/10/lab2#Controller">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/sasha/ontologies/2025/10/lab2#SoftwareModule"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/sasha/ontologies/2025/10/lab2#DataEntity -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/sasha/ontologies/2025/10/lab2#DataEntity"/>
+    
+
+
+    <!-- http://www.semanticweb.org/sasha/ontologies/2025/10/lab2#DataOperation -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/sasha/ontologies/2025/10/lab2#DataOperation">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/sasha/ontologies/2025/10/lab2#Process"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/sasha/ontologies/2025/10/lab2#Developer -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/sasha/ontologies/2025/10/lab2#Developer">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/sasha/ontologies/2025/10/lab2#HumanUser"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/sasha/ontologies/2025/10/lab2#DocumentOrientedStorage -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/sasha/ontologies/2025/10/lab2#DocumentOrientedStorage">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/sasha/ontologies/2025/10/lab2#StorageSystem"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/sasha/ontologies/2025/10/lab2#Documentation -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/sasha/ontologies/2025/10/lab2#Documentation">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/sasha/ontologies/2025/10/lab2#UnstructuredData"/>
+        <owl:disjointWith rdf:resource="http://www.semanticweb.org/sasha/ontologies/2025/10/lab2#ModelFile"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/sasha/ontologies/2025/10/lab2#HumanUser -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/sasha/ontologies/2025/10/lab2#HumanUser">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/sasha/ontologies/2025/10/lab2#Actor"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/sasha/ontologies/2025/10/lab2#Interface -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/sasha/ontologies/2025/10/lab2#Interface">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/sasha/ontologies/2025/10/lab2#SystemComponent"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/sasha/ontologies/2025/10/lab2#ModelFile -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/sasha/ontologies/2025/10/lab2#ModelFile">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/sasha/ontologies/2025/10/lab2#UnstructuredData"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/sasha/ontologies/2025/10/lab2#Process -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/sasha/ontologies/2025/10/lab2#Process"/>
+    
+
+
+    <!-- http://www.semanticweb.org/sasha/ontologies/2025/10/lab2#ProcessingModule -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/sasha/ontologies/2025/10/lab2#ProcessingModule">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/sasha/ontologies/2025/10/lab2#SoftwareModule"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/sasha/ontologies/2025/10/lab2#RelationalStorage -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/sasha/ontologies/2025/10/lab2#RelationalStorage">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/sasha/ontologies/2025/10/lab2#StorageSystem"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/sasha/ontologies/2025/10/lab2#SecurityModule -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/sasha/ontologies/2025/10/lab2#SecurityModule">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/sasha/ontologies/2025/10/lab2#SoftwareModule"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/sasha/ontologies/2025/10/lab2#SemiStructuredData -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/sasha/ontologies/2025/10/lab2#SemiStructuredData">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/sasha/ontologies/2025/10/lab2#DataEntity"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/sasha/ontologies/2025/10/lab2#SensorMetrics -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/sasha/ontologies/2025/10/lab2#SensorMetrics">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/sasha/ontologies/2025/10/lab2#StructuredData"/>
+        <owl:disjointWith rdf:resource="http://www.semanticweb.org/sasha/ontologies/2025/10/lab2#TimeSeries"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/sasha/ontologies/2025/10/lab2#SmartEnergySubsystem -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/sasha/ontologies/2025/10/lab2#SmartEnergySubsystem">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/sasha/ontologies/2025/10/lab2#AutomatedSystem"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/sasha/ontologies/2025/10/lab2#SoftwareModule -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/sasha/ontologies/2025/10/lab2#SoftwareModule">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/sasha/ontologies/2025/10/lab2#SystemComponent"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/sasha/ontologies/2025/10/lab2#StorageSystem -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/sasha/ontologies/2025/10/lab2#StorageSystem">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/sasha/ontologies/2025/10/lab2#SystemComponent"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/sasha/ontologies/2025/10/lab2#StructuredData -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/sasha/ontologies/2025/10/lab2#StructuredData">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/sasha/ontologies/2025/10/lab2#DataEntity"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/sasha/ontologies/2025/10/lab2#SystemComponent -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/sasha/ontologies/2025/10/lab2#SystemComponent"/>
+    
+
+
+    <!-- http://www.semanticweb.org/sasha/ontologies/2025/10/lab2#SystemLogs -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/sasha/ontologies/2025/10/lab2#SystemLogs">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/sasha/ontologies/2025/10/lab2#SemiStructuredData"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/sasha/ontologies/2025/10/lab2#TimeSeries -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/sasha/ontologies/2025/10/lab2#TimeSeries">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/sasha/ontologies/2025/10/lab2#StructuredData"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/sasha/ontologies/2025/10/lab2#UnstructuredData -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/sasha/ontologies/2025/10/lab2#UnstructuredData">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/sasha/ontologies/2025/10/lab2#DataEntity"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/sasha/ontologies/2025/10/lab2#Validation -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/sasha/ontologies/2025/10/lab2#Validation">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/sasha/ontologies/2025/10/lab2#AccessControl"/>
+    </owl:Class>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Individuals
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+    
+
+
+    <!-- http://www.semanticweb.org/sasha/ontologies/2025/10/lab2#JWT_Auth_Service -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/sasha/ontologies/2025/10/lab2#JWT_Auth_Service">
+        <rdf:type rdf:resource="http://www.semanticweb.org/sasha/ontologies/2025/10/lab2#SecurityModule"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/sasha/ontologies/2025/10/lab2#Main_Controller -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/sasha/ontologies/2025/10/lab2#Main_Controller">
+        <rdf:type rdf:resource="http://www.semanticweb.org/sasha/ontologies/2025/10/lab2#Controller"/>
+        <lab2:usesModule rdf:resource="http://www.semanticweb.org/sasha/ontologies/2025/10/lab2#JWT_Auth_Service"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/sasha/ontologies/2025/10/lab2#Modelling_System_Alpha -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/sasha/ontologies/2025/10/lab2#Modelling_System_Alpha">
+        <rdf:type rdf:resource="http://www.semanticweb.org/sasha/ontologies/2025/10/lab2#SmartEnergySubsystem"/>
+        <lab2:initiatesRequest rdf:resource="http://www.semanticweb.org/sasha/ontologies/2025/10/lab2#SmartEnergy_API_Gateway"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/sasha/ontologies/2025/10/lab2#MongoDB_Main -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/sasha/ontologies/2025/10/lab2#MongoDB_Main">
+        <rdf:type rdf:resource="http://www.semanticweb.org/sasha/ontologies/2025/10/lab2#DocumentOrientedStorage"/>
+        <lab2:hasHost>localhost</lab2:hasHost>
+        <lab2:hasPort rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">27017</lab2:hasPort>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/sasha/ontologies/2025/10/lab2#Redis_Cache_Layer -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/sasha/ontologies/2025/10/lab2#Redis_Cache_Layer">
+        <rdf:type rdf:resource="http://www.semanticweb.org/sasha/ontologies/2025/10/lab2#CacheStorage"/>
+        <lab2:hasPort rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">6379</lab2:hasPort>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/sasha/ontologies/2025/10/lab2#Shevchenko_Oleksandr -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/sasha/ontologies/2025/10/lab2#Shevchenko_Oleksandr">
+        <rdf:type rdf:resource="http://www.semanticweb.org/sasha/ontologies/2025/10/lab2#Developer"/>
+        <lab2:hasRole>Admin</lab2:hasRole>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/sasha/ontologies/2025/10/lab2#SmartEnergy_API_Gateway -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/sasha/ontologies/2025/10/lab2#SmartEnergy_API_Gateway">
+        <rdf:type rdf:resource="http://www.semanticweb.org/sasha/ontologies/2025/10/lab2#APIService"/>
+        <lab2:routesRequestTo rdf:resource="http://www.semanticweb.org/sasha/ontologies/2025/10/lab2#Main_Controller"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/sasha/ontologies/2025/10/lab2#System_Config_JSON -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/sasha/ontologies/2025/10/lab2#System_Config_JSON">
+        <rdf:type rdf:resource="http://www.semanticweb.org/sasha/ontologies/2025/10/lab2#ConfigurationFile"/>
+        <lab2:hasFormat>json</lab2:hasFormat>
+        <lab2:hasName>config_v1.json</lab2:hasName>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/sasha/ontologies/2025/10/lab2#Voltage_Metric_ID55 -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/sasha/ontologies/2025/10/lab2#Voltage_Metric_ID55">
+        <rdf:type rdf:resource="http://www.semanticweb.org/sasha/ontologies/2025/10/lab2#SensorMetrics"/>
+        <lab2:hasUnit>V</lab2:hasUnit>
+        <lab2:hasValue rdf:datatype="http://www.w3.org/2001/XMLSchema#double">220.5</lab2:hasValue>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/sasha/ontologies/2025/10/lab2#Weekly_Energy_Consumption -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/sasha/ontologies/2025/10/lab2#Weekly_Energy_Consumption">
+        <rdf:type rdf:resource="http://www.semanticweb.org/sasha/ontologies/2025/10/lab2#TimeSeries"/>
+        <lab2:hasTimestamp rdf:datatype="http://www.w3.org/2001/XMLSchema#dateTime">2025-02-20T12:00:00</lab2:hasTimestamp>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // General axioms
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+    <rdf:Description>
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AllDisjointClasses"/>
+        <owl:members rdf:parseType="Collection">
+            <rdf:Description rdf:about="http://www.semanticweb.org/sasha/ontologies/2025/10/lab2#Actor"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/sasha/ontologies/2025/10/lab2#DataEntity"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/sasha/ontologies/2025/10/lab2#Process"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/sasha/ontologies/2025/10/lab2#SystemComponent"/>
+        </owl:members>
+    </rdf:Description>
+    <rdf:Description>
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AllDisjointClasses"/>
+        <owl:members rdf:parseType="Collection">
+            <rdf:Description rdf:about="http://www.semanticweb.org/sasha/ontologies/2025/10/lab2#Aggregation"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/sasha/ontologies/2025/10/lab2#CRUD_Operation"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/sasha/ontologies/2025/10/lab2#Caching"/>
+        </owl:members>
+    </rdf:Description>
+    <rdf:Description>
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AllDisjointClasses"/>
+        <owl:members rdf:parseType="Collection">
+            <rdf:Description rdf:about="http://www.semanticweb.org/sasha/ontologies/2025/10/lab2#Authentication"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/sasha/ontologies/2025/10/lab2#Authorization"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/sasha/ontologies/2025/10/lab2#Validation"/>
+        </owl:members>
+    </rdf:Description>
+    <rdf:Description>
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AllDisjointClasses"/>
+        <owl:members rdf:parseType="Collection">
+            <rdf:Description rdf:about="http://www.semanticweb.org/sasha/ontologies/2025/10/lab2#CacheStorage"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/sasha/ontologies/2025/10/lab2#DocumentOrientedStorage"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/sasha/ontologies/2025/10/lab2#RelationalStorage"/>
+        </owl:members>
+    </rdf:Description>
+    <rdf:Description>
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AllDisjointClasses"/>
+        <owl:members rdf:parseType="Collection">
+            <rdf:Description rdf:about="http://www.semanticweb.org/sasha/ontologies/2025/10/lab2#Controller"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/sasha/ontologies/2025/10/lab2#ProcessingModule"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/sasha/ontologies/2025/10/lab2#SecurityModule"/>
+        </owl:members>
+    </rdf:Description>
+    <rdf:Description>
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AllDisjointClasses"/>
+        <owl:members rdf:parseType="Collection">
+            <rdf:Description rdf:about="http://www.semanticweb.org/sasha/ontologies/2025/10/lab2#Interface"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/sasha/ontologies/2025/10/lab2#SoftwareModule"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/sasha/ontologies/2025/10/lab2#StorageSystem"/>
+        </owl:members>
+    </rdf:Description>
+    <rdf:Description>
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AllDisjointClasses"/>
+        <owl:members rdf:parseType="Collection">
+            <rdf:Description rdf:about="http://www.semanticweb.org/sasha/ontologies/2025/10/lab2#SemiStructuredData"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/sasha/ontologies/2025/10/lab2#StructuredData"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/sasha/ontologies/2025/10/lab2#UnstructuredData"/>
+        </owl:members>
+    </rdf:Description>
+</rdf:RDF>
+
+
+
+<!-- Generated by the OWL API (version 4.5.29.2024-05-13T12:11:03Z) https://github.com/owlcs/owlapi -->
+
